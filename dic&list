@@ -1,0 +1,39 @@
+employees = [
+    {"name": "Ali", "age": 22, "dept": "IT", "salary": 50000},
+    {"name": "Sara", "age": 30, "dept": "HR", "salary": 60000},
+    {"name": "Tom", "age": 28, "dept": "IT", "salary": 55000},
+    {"name": "John", "age": 35, "dept": "Finance", "salary": 80000},
+    {"name": "Emma", "age": 40, "dept": "IT", "salary": 10000},
+    {"name": "Zara", "age": 25, "dept": "HR", "salary": 45000},
+]
+
+# Calculate average salary for IT dept only
+it_salaries = [emp["salary"] for emp in employees if emp["dept"] == "IT"]
+threshold = sum(it_salaries) / len(it_salaries)
+
+# Filter IT employees earning above IT average
+it_high_salary = [emp for emp in employees if emp["dept"] == "HR" and emp["salary"] > threshold]
+
+print("Dynamic Threshold (IT avg):", threshold)
+print(it_high_salary)
+
+
+hr_salaries = [emp["salary"] for emp in employees if emp["dept"] == "HR"]
+highest_hr_salary = max(hr_salaries) if hr_salaries else 0
+print("Highest Salary in HR Dept:", highest_hr_salary)
+
+it_salaries = [emp["salary"] for emp in employees if emp["dept"] == "IT"]
+highest_hr_salary = max(it_salaries) if it_salaries else 0
+print("Highest Salary in IT Dept:", highest_hr_salary)
+
+avg_it = sum(it_salaries) / len(it_salaries) if it_salaries else 0
+print("Average Salary in IT Dept:", avg_it)\
+
+avg_hr = sum(hr_salaries) / len(hr_salaries) if hr_salaries else 0
+print("Average Salary in HR Dept:", avg_hr)
+
+it_employees_age = [emp for emp in employees if emp["dept"] == "IT" and emp["age"] > 30]
+print(it_employees_age)
+
+
+

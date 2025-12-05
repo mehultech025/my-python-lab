@@ -1,0 +1,13 @@
+{'full_name': 'Ali Khan', 'age': 22, 'department': 'IT', 'salary': 50000, 'city': 'Lahore'}
+{'full_name': 'Ali Khan', 'age': 44, 'department': 'IT', 'salary': 50000, 'city': 'Lahore'}
+{'full_name': 'Sara Ahmed', 'age': 30, 'department': 'HR', 'salary': 60000, 'city': 'Karachi'}
+{'full_name': 'Sara Ahmed', 'age': 30, 'department': 'HR', 'salary': 62000, 'city': 'Karachi'}
+{'full_name': 'Tom Smith', 'age': 28, 'department': 'IT', 'salary': 55000, 'city': 'Islamabad'}
+{'full_name': 'Tom Smith', 'age': 28, 'department': 'IT', 'salary': 55000, 'city': 'Islamabad'}
+{'full_name': 'John Doe', 'age': 35, 'department': 'Finance', 'salary': 80000, 'city': 'Lahore'}
+{'full_name': 'john doe', 'age': 35, 'department': 'Finance', 'salary': 80000, 'city': 'Lahore'}
+{'full_name': 'Emma Watson', 'age': 40, 'department': 'IT', 'salary': 90000, 'city': 'Karachi'}
+{'full_name': 'Zara Ali', 'age': 25, 'department': 'HR', 'salary': 45000, 'city': 'Islamabad'}
+{'full_name': 'Zara Ali', 'age': 25, 'department': 'HR', 'salary': 45000, 'city': 'Islamabad'}
+{'full_name': 'Mike Brown', 'age': None, 'department': 'IT', 'salary': 70000, 'city': 'Lahore'}
+{'full_name': 'Sana Khan', 'age': 29, 'department': None, 'salary': 40000, 'city': 'Karachi'}

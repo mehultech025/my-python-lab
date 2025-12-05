@@ -1,0 +1,33 @@
+{
+    "company_name": "Tech Solutions",
+    "departments": [
+        {
+            "budget": 200000,
+            "employees": [
+                {
+                    "age": 22,
+                    "id": 1,
+                    "name": "Ali Khan",
+                    "performance_rating": 3.8,
+                    "projects": [
+                        {
+                            "deadline": "2025-12-31",
+                            "title": "Data Migration"
+                        },
+                        {
+                            "deadline": "2026-06-30",
+                            "title": "AI Chatbot"
+                        }
+                    ],
+                    "salary": 50000,
+                    "skills": [
+                        "Python",
+                        "SQL"
+                    ]
+                }
+            ],
+            "name": "IT"
+        }
+    ],
+    "founded": 2010
+}
